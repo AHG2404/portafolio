@@ -6,7 +6,7 @@
    ========================================================= */
 
 // Correo al que llegarán los mensajes del formulario (cámbialo por el tuyo)
-const CONTACT_EMAIL = "tucorreo@ejemplo.com";
+const CONTACT_EMAIL = "hernandezazai847@gmail.com";
 
 /* ---------- Menú móvil ---------- */
 const toggle = document.querySelector(".nav__toggle");

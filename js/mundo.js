@@ -27,7 +27,7 @@ const DATA = {
   rol: "web · IoT · robótica · 3D · ciberseguridad",
   propuesta: "Estudiante de 9.º semestre de Ingeniería en Sistemas Computacionales (ITESI). Desarrollo sistemas web e IoT, como Tamachih, mi tesis de monitoreo de suelo con ESP32, PHP y MySQL. También modelo en Blender y me apasiona la ciberseguridad.",
   cv: "docs/CV.pdf",
-  correo: "tucorreo@ejemplo.com",
+  correo: "hernandezazai847@gmail.com",
   github: "https://github.com/AHG2404",
   linkedin: "https://www.linkedin.com/in/tu-usuario",
   proyectos: [
