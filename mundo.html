@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Azai Hernández Guzmán | Portafolio 3D interactivo</title>
+  <meta name="description" content="Explora el portafolio de Azai Hernández Guzmán caminando por una red neón en 3D con temática de ciberseguridad.">
+  <meta name="theme-color" content="#02040a">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/mundo.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Pantalla de carga -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader__ring" aria-hidden="true"><span></span></div>
+    <p class="loader__text" id="loader-text">&gt; estableciendo conexión segura…</p>
+    <button class="btn btn--primary" id="start-btn" type="button" hidden>▶ Entrar al sistema</button>
+    <a class="loader__alt" href="index.html">Prefiero la versión clásica</a>
+  </div>
+
+  <!-- Escena 3D -->
+  <canvas id="scene" aria-label="Mundo 3D interactivo: camina con el personaje hacia los nodos para ver cada sección del portafolio"></canvas>
+
+  <!-- HUD superior -->
+  <header class="hud">
+    <a href="index.html" class="hud__logo" aria-label="Ir al portafolio clásico">&lt;AH /&gt;</a>
+    <nav class="hud__nav" aria-label="Ir a nodo">
+      <button type="button" data-goto="proyectos">Proyectos</button>
+      <button type="button" data-goto="habilidades">Habilidades</button>
+      <button type="button" data-goto="trayectoria">Trayectoria</button>
+      <button type="button" data-goto="contacto">Contacto</button>
+    </nav>
+    <a href="index.html" class="hud__classic">Versión clásica</a>
+  </header>
+
+  <!-- Ayuda de controles -->
+  <p class="hint" id="hint">
+    <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> o flechas para caminar · <kbd>Shift</kbd> correr · <kbd>R</kbd> reiniciar
+  </p>
+
+  <!-- Panel de información de cada nodo -->
+  <aside class="panel" id="panel" aria-live="polite" hidden>
+    <button class="panel__close" id="panel-close" type="button" aria-label="Cerrar panel">×</button>
+    <div id="panel-content"></div>
+  </aside>
+
+  <!-- Controles táctiles -->
+  <div class="touch" id="touch" aria-hidden="true">
+    <div class="touch__pad">
+      <button type="button" data-key="forward" class="up">▲</button>
+      <button type="button" data-key="left" class="left">◀</button>
+      <button type="button" data-key="right" class="right">▶</button>
+      <button type="button" data-key="back" class="down">▼</button>
+    </div>
+    <div class="touch__actions">
+      <button type="button" data-key="boost" class="run">CORRER</button>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="fallback">Este mundo 3D necesita JavaScript. <a href="index.html">Ver portafolio clásico</a>.</p>
+  </noscript>
+
+  <script>
+    // Si Three.js no carga (sin internet o WebGL no disponible) mostramos una salida.
+    setTimeout(function () {
+      if (!window.__worldReady) {
+        document.getElementById("loader-text").innerHTML =
+          'No se pudo cargar el mundo 3D en este dispositivo. <a href="index.html">Ver portafolio clásico</a>';
+      }
+    }, 12000);
+  </script>
+  <script src="js/mundo.js" defer></script>
+</body>
+</html>

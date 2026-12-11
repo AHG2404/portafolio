@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azai Hernández Guzmán | Desarrollo de Software, Web y Robótica</title>
+  <meta name="description" content="Portafolio de Azai Hernández Guzmán, estudiante de Ingeniería en Sistemas Computacionales (ITESI). Desarrollo de software y web con Python y HTML, y robótica competitiva.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- ===== ENCABEZADO / NAVEGACIÓN ===== -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#top" class="nav__logo" aria-label="Inicio">&lt;AH /&gt;</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="mundo.html">Modo 3D</a></li>
+        <li><a href="#contacto" class="nav__cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== 1. HERO ===== -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="hero__eyebrow"><span class="dot" aria-hidden="true"></span> Ing. en Sistemas Computacionales · ITESI · 9.º semestre</p>
+        <h1 id="hero-title" class="hero__title">Azai Hernández Guzmán</h1>
+        <p class="hero__role">Desarrollo Web, IoT &amp; Robótica · Animación 3D</p>
+        <p class="hero__value">
+          Desarrollo sistemas web e IoT, como <strong>Tamachih</strong>, mi tesis de monitoreo de suelo con
+          <strong>ESP32, PHP y MySQL</strong>. También modelo en <strong>Blender</strong> y me apasiona la <strong>ciberseguridad</strong>.
+        </p>
+        <div class="hero__actions">
+          <a href="docs/CV.pdf" class="btn btn--primary" download>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+            Descargar CV
+          </a>
+          <a href="mundo.html" class="btn btn--ghost">🎮 Explorar en 3D</a>
+          <a href="#contacto" class="btn btn--ghost">Contáctame</a>
+          <a href="https://github.com/AHG2404" class="btn btn--icon" target="_blank" rel="noopener" aria-label="Perfil de GitHub">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <figure class="hero__photo">
+        <img src="assets/img/avatar.svg" alt="Fotografía de Azai Hernández Guzmán" width="320" height="320" fetchpriority="high">
+      </figure>
+    </section>
+
+    <!-- ===== 2. PROYECTOS ===== -->
+    <section class="section container" id="proyectos" aria-labelledby="proyectos-title">
+      <header class="section__header">
+        <p class="section__kicker">01 · Proyectos</p>
+        <h2 id="proyectos-title">Catálogo de proyectos</h2>
+        <p class="section__lead">IoT, web, robótica y 3D: qué problema resolví y con qué tecnologías.</p>
+      </header>
+
+      <div class="projects">
+        <!-- Proyecto 1: Tamachih (tesis) -->
+        <article class="card card--featured">
+          <img class="card__img" src="assets/img/tamachih-panel.jpg" alt="Panel principal de la plataforma web Tamachih con las lecturas de humedad, temperatura, conductividad, pH, nitrógeno, fósforo y potasio" width="1200" height="517" loading="lazy">
+          <div class="card__body">
+            <p class="card__badge">🎓 Tesis profesional · 2025</p>
+            <h3 class="card__title">Tamachih: monitoreo de suelo con IoT</h3>
+            <p class="card__desc">
+              Sin datos del suelo, los agricultores fertilizan y riegan a ciegas. Diseñé un dispositivo con ESP32 que mide
+              <strong>7 parámetros del suelo</strong> y una plataforma web que los muestra en tablas, gráficas y mapa para tomar mejores decisiones.
+            </p>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>ESP32</li><li>RS485</li><li>Python</li><li>PHP</li><li>MySQL</li><li>HTML/CSS</li><li>OpenStreetMap</li>
+            </ul>
+            <div class="card__links">
+              <button class="link link--btn" type="button" data-modal="modal-tamachih">Ver caso de estudio →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 2: Robótica InnovaTec -->
+        <article class="card">
+          <img class="card__img" src="assets/img/proyecto-robot.svg" alt="Ilustración del robot de competencia de InnovaTec" width="640" height="360" loading="lazy">
+          <div class="card__body">
+            <h3 class="card__title">Robot de competencia · InnovaTec</h3>
+            <p class="card__desc">Integrante del equipo de robótica en dos ediciones de InnovaTec. Llegamos a la <strong>etapa regional</strong> representando al plantel y presentamos el funcionamiento del robot ante jueces.</p>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>Robótica</li><li>Trabajo en equipo</li><li><mark class="todo">[Placa / sensores]</mark></li>
+            </ul>
+            <div class="card__links">
+              <button class="link link--btn" type="button" data-modal="modal-robot">Ver detalles →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 3: Este portafolio 3D -->
+        <article class="card">
+          <img class="card__img" src="assets/img/proyecto-portafolio.svg" alt="Personaje de neón caminando por una red digital en el portafolio interactivo" width="640" height="360" loading="lazy">
+          <div class="card__body">
+            <h3 class="card__title">Portafolio 3D interactivo</h3>
+            <p class="card__desc">Los portafolios tradicionales se parecen entre sí. Construí uno explorable: un personaje camina por una red neón con temática de ciberseguridad y cada nodo muestra una sección.</p>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Three.js</li><li>Blender</li>
+            </ul>
+            <div class="card__links">
+              <button class="link link--btn" type="button" data-modal="modal-portafolio">Ver caso de estudio →</button>
+              <a class="link" href="https://github.com/AHG2404/portafolio" target="_blank" rel="noopener">Código</a>
+              <a class="link" href="mundo.html">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 4: Modelos 3D en Blender -->
+        <article class="card">
+          <img class="card__img" src="assets/img/proyecto-blender.svg" alt="Ilustración de un modelo 3D en malla de alambre dentro de Blender" width="640" height="360" loading="lazy">
+          <div class="card__body">
+            <h3 class="card__title">Modelado y animación 3D · Blender</h3>
+            <p class="card__desc">Modelos 3D creados en Blender: modelado, materiales y animación. <mark class="todo">[Completar: qué modelos hiciste y para qué]</mark></p>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>Blender</li><li>Modelado 3D</li><li>Animación</li>
+            </ul>
+            <div class="card__links">
+              <button class="link link--btn" type="button" data-modal="modal-blender">Ver galería →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== MODALES (vista detallada de proyectos) ===== -->
+    <dialog class="modal" id="modal-portafolio" aria-labelledby="m3-title">
+      <article class="modal__content">
+        <button class="modal__close" type="button" aria-label="Cerrar">×</button>
+        <p class="section__kicker">Caso de estudio</p>
+        <h3 id="m3-title">Portafolio 3D interactivo</h3>
+        <img src="assets/img/proyecto-portafolio.svg" alt="Vista del mundo 3D del portafolio" width="640" height="360" loading="lazy">
+
+        <h4>Arquitectura del sistema</h4>
+        <ol class="arch">
+          <li><strong>Versión clásica (index.html):</strong> HTML semántico, CSS mobile-first y JavaScript vanilla; es la base accesible del sitio.</li>
+          <li><strong>Mundo 3D (mundo.html):</strong> escena en Three.js con suelo de cuadrícula hecho con un shader propio, post-procesado <em>bloom</em> y 4 nodos temáticos de ciberseguridad (terminales, firewall, candado).</li>
+          <li><strong>Personaje animado:</strong> ciclo de caminar y correr procedural (rotación de articulaciones por código), preparado para cargar un personaje animado en Blender (.glb).</li>
+          <li><strong>Movimiento propio:</strong> control relativo a la cámara y colisiones programadas a mano, sin librería de física.</li>
+          <li><strong>Capa de contenido:</strong> los textos del mundo salen de un solo objeto de datos y se muestran en paneles HTML accesibles.</li>
+        </ol>
+
+        <h4>Retos técnicos superados</h4>
+        <ul>
+          <li>Animar al personaje solo con código y que empuje bloques de datos que chocan entre sí, sin motor de física.</li>
+          <li>Controles para teclado y para pantallas táctiles en celular.</li>
+          <li>Mantener la accesibilidad: siempre existe una versión clásica sin WebGL.</li>
+        </ul>
+
+        <h4>Resultados</h4>
+        <dl class="metrics">
+          <div><dt>2</dt><dd>versiones: clásica y 3D</dd></div>
+          <div><dt>4</dt><dd>nodos explorables</dd></div>
+          <div><dt>0</dt><dd>frameworks de CSS o física</dd></div>
+        </dl>
+      </article>
+    </dialog>
+
+    <dialog class="modal" id="modal-tamachih" aria-labelledby="m1-title">
+      <article class="modal__content">
+        <button class="modal__close" type="button" aria-label="Cerrar">×</button>
+        <p class="section__kicker">Caso de estudio · Tesis profesional (ITESI, 2025)</p>
+        <h3 id="m1-title">Tamachih: Sistema de monitoreo y análisis de parámetros del suelo</h3>
+        <p>Tesis para obtener el grado de Ingeniero en Sistemas Computacionales: <em>“Sistema de monitoreo y análisis de parámetros del suelo para la optimización de la gestión agrícola”</em>.</p>
+        <img src="assets/img/tamachih-panel.jpg" alt="Panel principal de Tamachih: parcelas, dispositivos y la última medición de cada parámetro con indicador en rango o fuera de rango" width="1200" height="517" loading="lazy">
+
+        <h4>El problema</h4>
+        <p>Medir el suelo de forma manual es lento y poco preciso. Sin conocer el pH, la humedad o los nutrientes, los cultivos reciben agua y fertilizante de más o de menos, lo que baja la producción y daña el suelo.</p>
+
+        <h4>Arquitectura del sistema</h4>
+        <ol class="arch">
+          <li><strong>Adquisición (campo):</strong> sensor de suelo RS485 que mide humedad, temperatura, conductividad eléctrica, pH, nitrógeno, fósforo y potasio, más un módulo GPS.</li>
+          <li><strong>Dispositivo:</strong> ESP32 que lee el sensor por UART/RS485 y envía los datos por Wi-Fi; alimentado con 4 baterías Li-ion 18650 dentro de una carcasa impresa en 3D.</li>
+          <li><strong>Servidor:</strong> API en PHP que valida cada lectura y la guarda en MySQL (usuarios, parcelas, dispositivos y lecturas).</li>
+          <li><strong>Presentación:</strong> plataforma web responsiva con panel, lecturas con estadísticas, gráficas, mapa en OpenStreetMap y exportación a CSV; además, una app móvil que recibe lecturas por Bluetooth.</li>
+        </ol>
+        <div class="gallery">
+          <figure><img src="assets/img/tamachih-arquitectura.jpg" alt="Diagrama de arquitectura: capa de adquisición con GPS, sensor RS485 y ESP32; capa de servidor con PHP y MySQL; capa de presentación con la plataforma web" width="800" height="1089" loading="lazy"><figcaption>Arquitectura por capas</figcaption></figure>
+          <figure><img src="assets/img/tamachih-prototipo.jpg" alt="Interior del prototipo: ESP32, módulo RS485 y convertidores de voltaje dentro de una carcasa negra impresa en 3D" width="800" height="1067" loading="lazy"><figcaption>Prototipo físico</figcaption></figure>
+          <figure><img src="assets/img/tamachih-app.jpg" alt="App móvil Tamachih mostrando temperatura, humedad, conductividad, pH y NPK recibidos por Bluetooth" width="480" height="1013" loading="lazy"><figcaption>App móvil</figcaption></figure>
+        </div>
+
+        <h4>Seguridad aplicada</h4>
+        <ul>
+          <li>Contraseñas cifradas con <code>password_hash</code> y clave de cada dispositivo guardada como hash SHA-256.</li>
+          <li>Consultas preparadas para evitar inyección SQL.</li>
+          <li>Control de acceso por roles (administrador y usuario).</li>
+          <li>Validación de rangos en la API: lecturas imposibles (por ejemplo, pH de 15 o −1) se rechazan con código 400.</li>
+        </ul>
+
+        <h4>Retos técnicos superados</h4>
+        <ul>
+          <li>Comunicar el ESP32 con el sensor industrial por RS485 (control de dirección DE/RE).</li>
+          <li>Alimentar todo con baterías mediante convertidores elevadores para operar en campo sin red eléctrica.</li>
+          <li>Diseñar una base de datos que relacione cada lectura con su parcela, dispositivo, profundidad y coordenadas GPS.</li>
+        </ul>
+
+        <h4>Métricas y resultados</h4>
+        <dl class="metrics">
+          <div><dt>7</dt><dd>parámetros del suelo medidos</dd></div>
+          <div><dt>&lt;20 s</dt><dd>para 4 lecturas consecutivas</dd></div>
+          <div><dt>17</dt><dd>casos de prueba (caja negra y blanca)</dd></div>
+        </dl>
+        <p class="modal__note">En la prueba preliminar (01/12/2025) el prototipo registró pH 7.58, 21.73 °C, 18.38 % de humedad y 393 µS/cm. Los profesores evaluaron el proyecto como un trabajo sólido y bien desarrollado.</p>
+      </article>
+    </dialog>
+
+    <dialog class="modal" id="modal-blender" aria-labelledby="m4-title">
+      <article class="modal__content">
+        <button class="modal__close" type="button" aria-label="Cerrar">×</button>
+        <p class="section__kicker">Galería 3D</p>
+        <h3 id="m4-title">Modelado y animación en Blender</h3>
+        <p>Modelos creados en Blender. <mark class="todo">[Completar: nombre de cada modelo, qué técnica usaste (modelado, texturizado, rigging, animación) y cuánto tiempo te llevó]</mark></p>
+        <div class="gallery">
+          <figure><img src="assets/img/proyecto-blender.svg" alt="Espacio para render de un modelo de Blender" width="640" height="360" loading="lazy"><figcaption><mark class="todo">[Render 1]</mark></figcaption></figure>
+          <figure><img src="assets/img/proyecto-blender.svg" alt="Espacio para render de un modelo de Blender" width="640" height="360" loading="lazy"><figcaption><mark class="todo">[Render 2]</mark></figcaption></figure>
+          <figure><img src="assets/img/proyecto-blender.svg" alt="Espacio para render de un modelo de Blender" width="640" height="360" loading="lazy"><figcaption><mark class="todo">[Render 3]</mark></figcaption></figure>
+        </div>
+      </article>
+    </dialog>
+
+    <dialog class="modal" id="modal-robot" aria-labelledby="m2-title">
+      <article class="modal__content">
+        <button class="modal__close" type="button" aria-label="Cerrar">×</button>
+        <p class="section__kicker">Robótica competitiva</p>
+        <h3 id="m2-title">Robot de competencia · InnovaTec</h3>
+        <h4>Participación</h4>
+        <ul>
+          <li>Dos ediciones de InnovaTec en la categoría de robótica.</li>
+          <li>Etapa regional alcanzada representando al plantel.</li>
+          <li>Presentación del funcionamiento del robot ante jueces.</li>
+        </ul>
+        <h4>Mi aporte</h4>
+        <p><mark class="todo">[Completar: tu parte específica (programación, armado, pruebas) y la plataforma o tecnologías del robot]</mark></p>
+      </article>
+    </dialog>
+
+    <!-- ===== 3. STACK TECNOLÓGICO ===== -->
+    <section class="section container" id="habilidades" aria-labelledby="habilidades-title">
+      <header class="section__header">
+        <p class="section__kicker">02 · Habilidades</p>
+        <h2 id="habilidades-title">Stack tecnológico</h2>
+        <p class="section__lead">Organizado por áreas. Sin porcentajes: los proyectos hablan por mí.</p>
+      </header>
+
+      <div class="skills">
+        <article class="skill">
+          <h3>Programación</h3>
+          <ul class="tags"><li>Python</li><li>PHP</li><li>JavaScript</li><li>SQL</li></ul>
+        </article>
+        <article class="skill">
+          <h3>Desarrollo Web</h3>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>PHP</li><li>APIs REST</li><li>Three.js</li></ul>
+        </article>
+        <article class="skill">
+          <h3>IoT / Hardware</h3>
+          <ul class="tags"><li>ESP32</li><li>RS485 / UART</li><li>Sensores de suelo</li><li>GPS</li><li>Baterías Li-ion</li><li>Robótica competitiva</li></ul>
+        </article>
+        <article class="skill">
+          <h3>Herramientas</h3>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>Blender</li><li>Impresión 3D</li><li><mark class="todo">[Editor, otras]</mark></li></ul>
+        </article>
+        <article class="skill">
+          <h3>Bases de datos y seguridad</h3>
+          <ul class="tags"><li>MySQL</li><li>Consultas preparadas</li><li>Hash de contraseñas</li><li>Control de acceso por roles</li></ul>
+        </article>
+        <article class="skill">
+          <h3>3D e intereses</h3>
+          <ul class="tags"><li>Modelado 3D</li><li>Animación</li><li>Ciberseguridad</li></ul>
+        </article>
+        <article class="skill">
+          <h3>Habilidades blandas</h3>
+          <ul class="tags"><li>Disciplina</li><li>Trabajo en equipo</li><li>Pensamiento estratégico</li><li>Presentación ante jueces</li></ul>
+        </article>
+        <article class="skill">
+          <h3>Idiomas</h3>
+          <ul class="tags"><li>Español (nativo)</li><li><mark class="todo">[Inglés / japonés: nivel]</mark></li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 4. TRAYECTORIA ===== -->
+    <section class="section container" id="trayectoria" aria-labelledby="trayectoria-title">
+      <header class="section__header">
+        <p class="section__kicker">03 · Trayectoria</p>
+        <h2 id="trayectoria-title">Formación y logros</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <time><mark class="todo">[Ingreso]</mark> — Actualidad (9.º semestre)</time>
+          <h3>Ingeniería en Sistemas Computacionales</h3>
+          <p>Instituto Tecnológico Superior de Irapuato (ITESI) · Irapuato, Guanajuato.</p>
+        </li>
+        <li class="timeline__item">
+          <time datetime="2025">2025</time>
+          <h3>Tesis profesional · Tamachih</h3>
+          <p>“Sistema de monitoreo y análisis de parámetros del suelo para la optimización de la gestión agrícola”. Opción I, ITESI.</p>
+        </li>
+        <li class="timeline__item">
+          <time><mark class="todo">[Años]</mark></time>
+          <h3>InnovaTec · Categoría de robótica</h3>
+          <p>Dos ediciones; llegué a la etapa regional representando al plantel.</p>
+        </li>
+        <li class="timeline__item">
+          <time><mark class="todo">[Años]</mark></time>
+          <h3>Bachillerato Bivalente Militarizado Batallón Primer Ligero</h3>
+          <p>Formación que respalda mi disciplina y trabajo en equipo. Premio de robótica <mark class="todo">[concurso y año]</mark>.</p>
+        </li>
+        <li class="timeline__item">
+          <time><mark class="todo">[Año]</mark></time>
+          <h3>2.º lugar en ajedrez · Categoría sub-18</h3>
+          <p><mark class="todo">[Nombre del torneo]</mark></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== 5. CONTACTO ===== -->
+    <section class="section container" id="contacto" aria-labelledby="contacto-title">
+      <header class="section__header">
+        <p class="section__kicker">04 · Contacto</p>
+        <h2 id="contacto-title">Trabajemos juntos</h2>
+        <p class="section__lead">Busco oportunidades en desarrollo de software y web, IoT, robótica o en ciberseguridad. ¿Tienes una vacante o un proyecto? Escríbeme.</p>
+      </header>
+
+      <div class="contact">
+        <form class="form" id="contact-form" novalidate>
+          <div class="form__group">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" autocomplete="name" required minlength="3">
+            <p class="form__error" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="form__group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="form__error" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="form__group">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <p class="form__error" id="message-error" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+          <p class="form__status" id="form-status" role="status"></p>
+        </form>
+
+        <ul class="contact__links">
+          <li>
+            <span class="contact__static">
+              <span class="contact__label">Ubicación</span>
+              Irapuato, Guanajuato
+            </span>
+          </li>
+          <li>
+            <a href="mailto:tucorreo@ejemplo.com">
+              <span class="contact__label">Correo</span>
+              tucorreo@ejemplo.com
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/AHG2404" target="_blank" rel="noopener">
+              <span class="contact__label">GitHub</span>
+              github.com/AHG2404
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">
+              <span class="contact__label">LinkedIn</span>
+              linkedin.com/in/tu-usuario
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Azai Hernández Guzmán · Hecho con HTML, CSS y JavaScript.</p>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
